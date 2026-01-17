@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NeonFlix - კიბერ კინოს უნიკალური სამყარო">
+    <meta name="keywords" content="ფილმები, კინო, movies, cinema, neon">
+    <title>NeonFlix - Cyber Cinema</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1><span class="neon-text">NEON</span><span class="flux-text">FLIX</span></h1>
+                    <p class="logo-tagline">CYBER CINEMA</p>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">მთავარი</a></li>
+                    <li><a href="#trending" class="nav-link">ტრენდული</a></li>
+                    <li><a href="#search" class="nav-link">ძიება</a></li>
+                    <li><a href="#about" class="nav-link">ჩვენ შესახებ</a></li>
+                </ul>
+
+                <div class="burger" id="burger">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="glitch-container">
+                        <h2 class="hero-title glitch" data-text="შემოდი კიბერ კინოს სამყაროში">შემოდი კიბერ კინოს სამყაროში</h2>
+                    </div>
+                    <p class="hero-description">ათასობით ფილმი ციფრულ უნივერსში</p>
+                    <p class="hero-subtext">[ EXPERIENCE THE FUTURE OF CINEMA ]</p>
+                    <button class="btn btn-primary">
+                        <span class="btn-icon">▶</span> სისტემაში შესვლა
+                    </button>
+                </div>
+                <div class="hero-animation">
+                    <div class="neon-grid"></div>
+                    <div class="floating-cube"></div>
+                    <div class="scan-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section" id="search">
+            <div class="container">
+                <h2 class="section-title">მოძებნე შენი საყვარელი ფილმი</h2>
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="შეიყვანე ფილმის სახელი..."
+                    >
+                    <button class="btn btn-search" id="searchBtn">
+                        <span>🔍</span> ძიება
+                    </button>
+                </div>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </section>
+
+        <section class="trending-section" id="trending">
+            <div class="container">
+                <h2 class="section-title">ტრენდული ფილმები</h2>
+                <div class="movies-grid" id="moviesGrid">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="movie-details" id="movieDetails" style="display: none;">
+            <div class="container">
+                <button class="btn btn-back" id="backBtn">← უკან</button>
+                <div class="details-content">
+                    <div class="details-poster">
+                        <img id="detailsPoster" src="" alt="Movie Poster">
+                    </div>
+                    <div class="details-info">
+                        <h2 id="detailsTitle"></h2>
+                        <div class="details-meta">
+                            <span class="meta-item" id="detailsYear"></span>
+                            <span class="meta-item" id="detailsRated"></span>
+                            <span class="meta-item" id="detailsRuntime"></span>
+                        </div>
+                        <div class="details-rating" id="detailsRating"></div>
+                        <p class="details-plot" id="detailsPlot"></p>
+                        <div class="details-extra">
+                            <p><strong>Director:</strong> <span id="detailsDirector"></span></p>
+                            <p><strong>Actors:</strong> <span id="detailsActors"></span></p>
+                            <p><strong>Genre:</strong> <span id="detailsGenre"></span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title"><span class="bracket">[</span> NeonFlix Features <span class="bracket">]</span></h2>
+                <div class="about-content">
+                    <article class="about-card">
+                        <div class="card-icon neon-icon">◆</div>
+                        <h3>CYBER DATABASE</h3>
+                        <p>ათასობით ფილმი ციფრულ არქივში</p>
+                        <div class="card-line"></div>
+                    </article>
+                    <article class="about-card">
+                        <div class="card-icon neon-icon">★</div>
+                        <h3>NEURAL RATINGS</h3>
+                        <p>IMDB რეიტინგები რეალურ დროში</p>
+                        <div class="card-line"></div>
+                    </article>
+                    <article class="about-card">
+                        <div class="card-icon neon-icon">◉</div>
+                        <h3>QUANTUM SEARCH</h3>
+                        <p>მყისიერი ძიება AI ძრავით</p>
+                        <div class="card-line"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><span class="neon-text">NEON</span><span class="flux-text">FLIX</span></h3>
+                    <p>კიბერ კინოს პორტალი</p>
+                    <p class="footer-code">v2.0.26 :: SYSTEM ACTIVE</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ბმულები</h4>
+                    <ul>
+                        <li><a href="#home">მთავარი</a></li>
+                        <li><a href="#trending">ტრენდული</a></li>
+                        <li><a href="#search">ძიება</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>კონტაქტი</h4>
+                    <p>info@cineverse.ge</p>
+                    <p>+995 555 123 456</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NeonFlix Industries. All Rights Reserved. Powered by OMDb Neural Network</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
